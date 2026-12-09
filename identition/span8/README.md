@@ -1,159 +1,192 @@
----
-sort: 32
-spin: 44
-span: 
-suit: 
-description: 
----
-# Fundamental Forces (span 8)
+# Prime Unit Identity
+
+We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://github.com/eq19)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
 {% include list.liquid all=true %}
 
-In many ways, a _[black hole](https://en.wikipedia.org/wiki/Black_hole)_ acts like an ideal black body, as ***it reflects no light***. Here is an animated simulation of a Schwarzschild black hole with a galaxy passing behind. Around the time of alignment, extreme gravitational lensing of the galaxy is observed.
+This presentation was inspired by [theoretical works](https://github.com/eq19/maps/files/13468466/OU1938-Y1.1.pdf) from _[Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)_ who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Meson)_ of strong nuclear force.
 
-[![black hole](https://user-images.githubusercontent.com/8466209/220674107-f4b5daff-b0cb-46d0-990f-50fccd88a599.gif)](https://en.wikipedia.org/wiki/Black_hole)
+## Addition Zones
 
-```
-                largest part=21 → 11+13+12=36 →  MEC30
-                        ↓                      |
----+-----+-----+-----+-----+                   ↓
- 1 | 19  | 1   | 20  | 21  |-------------------|-----
----+-----+-----+-----+-----+                   ↓     |
- 2 | 18  | 21  | 39  | 60  |-------------------      |
----+-----+-----+-----+-----+                   |     |
- 3 |{63} | 40  | 103 | 143 |-------------      |     |
----+-----+-----+-----+-----+             |     |     |
- 4 | 37  | 104 | 141 | 245 |-------      |     |     |
----+-----+-----+-----+-----+       |     |     |     |
- 5 | 10* | 142 | 152 | 294 |- 11** | 13  | 12  | 12  | 18
----+-----+-----+-----+-----+       |     |     |     |
- 6 | 24  | 153 | 177 | 332 |-------      |     |     |
----+-----+-----+-----+-----+             |     |     |
- 7 | 75  | 178 | 253 | 431 |-------------      |     |
----+-----+-----+-----+-----+                   |     |
- 8 | 30  | 254 | 284 | 538 |-------------------      |
----+-----+-----+-----+-----+                   ↓     |
- 9 | 1   | 285 | 286 | 571 |-------------------|-----
-===+=====+=====+=====+=====+                   ↓
-45 | 277 |                      ← 11+13+12=36 ←  MEC30
----+-----+                                     |
- ↑
-Note:
-10* stands as the central rank
-11** stands as the central parts
-```
-
-According to the observations made by NASA, Astronomers have uncovered ***[TON 618](https://en.wikipedia.org/wiki/TON_618#Supermassive_black_hole)*** as the record breaking supermassive black hole, weighing 66 trillion and brilliantly as 140 trillion times that of the Sun, making it one of the brightest object in the Universe. 
-
-[![default](https://user-images.githubusercontent.com/8466209/223629156-8cfdfb46-1884-4f45-bbb6-d11093ac3834.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rotation-vs-revolution)
-
-If the statement that it is indeed located at the center of our universe then the said black hole would behave as the exchange position between ***[twin (2) universes](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#dark-energi)***. This would for sure strengthen the syntax algorithm of our _[implementation](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation)_.
-
-***7 x 11 = 77 = 99 - 22 = 11 x (9 -2)***
-
-```
-  #8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-
-```
-
-```liquid
-Direction:
-- The initial of 168 & 329 brings the 102 as 100+2 to π(π(10000))-1=200 or 100 x 2.
-- Then the 289 lets this 100x2 to 100² so it brings 100 to 10000 by the power of 2.
-- At the last it will be separated by the scheme of 168 to 102 goes back 100 and 2.
- 
-Conclution:
-- All of the other primes than 2 is 1 less than the number n times the number of 2. 
-- Those Mersenne primes is generated as 1 less than the power n of the number of 2. 
-- Thus they will conseqently be carried out by the same scheme of this number of 2.
-```
-
-Perceptually, everything is separate and finite. But actually, everything is connected and infinite. It is this infinite connection, despite our limited finite perceptions, that makes us one with the cosmos.
-
-## Primes Platform
+Here we would like to explain the way of said prime identity on getting the [arithmetic expression](https://youtu.be/S9oPqBeSsZA) of an ***individual unit identity*** such as a taxicab number below.
 
 ```note
-This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
+It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
 ```
 
-```liquid
-1st layer:
-It has a total of 1000 numbers
-Total primes = π(1000) = 168 primes
+[![Ramanujan-Hardy number](https://user-images.githubusercontent.com/36441664/103107461-173c2b00-4671-11eb-962c-da7e9eab022e.png)](https://en.wikipedia.org/wiki/1729_(number))
 
-2nd layer:
-It will start by π(168)+1 as the 40th prime
-It has 100x100 numbers or π(π(10000)) = 201 primes
-Total cum primes = 168 + (201-40) = 168+161 = 329 primes
+These three (3) number are [twin primes](https://en.wikipedia.org/wiki/Twin_prime). We called the pairs as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_. Our scenario is mapping the distribution out of these pairs by taking the symmetrical behaviour of 36 as the smallest power (greater than 1) which is not a prime power.
 
-3rd layer:
-Behave the same as 2nd layer which has a total of 329 primes
-The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
-This 1000 primes will become 1000 numbers by 1st layer of the next level
-Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
+```tip
+The smallest square number expressible as the sum of **four (4) consecutive primes** in two ways (5 + 7 + 11 + 13 and 17 + 19) which are also **two (2) couples** of prime twins! _([Prime Curios!](https://en.wikipedia.org/wiki/1729_(number)](https://primes.utm.edu/curios/page.php?number_id=270)))_.
 ```
 
-Plottng ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
-
-***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
-
-[![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
-
-I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in.
-
->That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
-
-[![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
-
-![](https://user-images.githubusercontent.com/8466209/206918483-5016aa03-2bc1-4dcf-a7dd-29f2c4453787.png)
-
-![](https://user-images.githubusercontent.com/8466209/206918218-95c875a7-0080-44e5-8ade-1ff776f9c30d.png)
-
-![](https://user-images.githubusercontent.com/8466209/206888301-0ba40a6a-2caa-4dfe-92ef-5a9db590f85d.png)
-
-![](https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png)
-
-![default](https://user-images.githubusercontent.com/8466209/202152303-4b85138b-eb65-4d99-bf7a-3b52729e1f13.png)
-
-[![runner](https://user-images.githubusercontent.com/8466209/223616353-0e1be019-16e8-40d1-bb0c-465a9837d7bb.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#four-4-vector)
-
-## Everything is linked
-
-The ***ζ(s)*** will behave as ***the other universe (not the twin)*** which was initiated paralelly by a [big bang](https://en.wikipedia.org/wiki/Big_Bang). While this parts are relativity young. it will continue to grow as a [four-vector](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#lexer-vs-parser). So it will need a gap between each identities to proceed the thing.
-
->Once a black hole has formed, it can continue to grow by absorbing additional matter. Any black hole will continually absorb gas and interstellar dust from its surroundings. This growth process is one possible way through which some supermassive black holes may have been formed _([Wikipedia](https://en.wikipedia.org/wiki/Black_hole#High-energy_collisions#Growth))_
-
-[![Infinite number](https://user-images.githubusercontent.com/8466209/222023510-e57f97a6-5026-4027-b105-25a4290ed2de.png)](https://en.wikipedia.org/wiki/Black_hole#High-energy_collisions)
-
-By our universe it could be represented by _the central black hole_ which is very strong to throw away every objects but it has no resistance against any exchange from _[the other universe](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rotation-vs-revolution)_. 
-
->In quantum field theory, the ***mass gap*** is the difference in energy between the lowest energy state, the vacuum, and the next lowest energy state. The energy of the vacuum is zero by definition, and assuming that all energy states can be thought of as particles in plane-waves, the mass gap is the mass of the lightest particle _([Wikipedia](https://en.wikipedia.org/wiki/Mass_gap))_.
-
-[![the central black hole_](https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rotation-vs-revolution)
-
-So by the ζ(s) then our [multiverse](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rotation-vs-revolution) is belong to a group of multiple universes inside the ***lightest particle*** of a mass gap out of one of _[the like of them](https://legacy.quran.com/65/12)_ somewhere in an infinite number of [another parallel universes](https://www.instagram.com/reel/CmrFIXpBGsV/?igshid=OWEyOTRmYTI=).
-
->***[Prof Stephen Hawking](https://en.wikipedia.org/wiki/Stephen_Hawking)'s [final research paper](https://arxiv.org/pdf/1810.01847.pdf) [suggests that our Universe may be one of many similar](https://link.springer.com/content/pdf/10.1007/JHEP04(2018)147.pdf)*** _([BBC News](https://www.bbc.com/news/science-environment-43976977))_.
-
-[![everything is linked](https://user-images.githubusercontent.com/8466209/221993489-2f2b5a6f-68b5-474d-88af-4babddf60df4.png)](https://www.bbc.com/news/science-environment-43976977)
-
-[Another suggestion](https://www.instagram.com/reel/Crtd99OtzoI/?igshid=NjZiM2M3MzIxNA==) which has just yet been in a topic of the science is that the similar behaviour also happen by particles such as hydrogen which is throwing all of the waves ***out of the central***. So hypothetically it suppose to have a populated infinite number of its own parallel universes because whatever [a smallest thing](https://www.instagram.com/reel/Cmy5WFzoujq/) is arised, they could only exist by _[the same law of physics](https://www.instagram.com/reel/Cqq8s4og2LV/?igshid=MDJmNzVkMjY=)_,
-
->Wave functions of the electron in a hydrogen atom at different energy levels. Quantum mechanics ***cannot predict*** the exact location of a particle in space. The brighter areas represent a higher probability of finding the electron _([Wikipedia](https://en.wikipedia.org/wiki/Quantum_physics))_.
-
-[![the electron in a hydrogen](https://user-images.githubusercontent.com/8466209/219906653-b96d4d30-6d74-4bef-b6de-f5bc9d7fefdc.png)](https://en.wikipedia.org/wiki/Quantum_physics)
+```scss
+$True Prime Pairs:
+ (5,7), (11,13), (17,19)
  
-Consider that this law of physics would exist everywhere. So it is also one of their law when the ***[1st sequence](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#bonding-position)*** of the ten (10) digits of ***0719425863*** in Euler's number ***[is zero (0)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-vs-zero)***. Thus theoretically it speaks if _an existence of everything arose from nothingness_.
+ layer|  i  |   f
+ -----+-----+---------
+      |  1  | 5
+   1  +-----+
+      |  2  | 7
+ -----+-----+---  } 36 » 6®
+      |  3  | 11
+   2  +-----+
+      |  4  | 13
+ -----+-----+---------
+      |  5  | 17
+   3  +-----+     } 36 » 6®
+      |  6  | 19
+ -----+-----+---------
+```
+
+Thus in short this is all about a method that we called as the ***[19 vs 18 Scenario](https://www.eq19.com/grammar/identition/#the-77-principles)*** of mapping [the quantum way](https://www.google.com/search?q=eQuantum) within a huge of [primes objects](https://github.com/eq19) (5 to 19) by [lexering](https://en.wikipedia.org/wiki/Lexer_generator) (11) the un[grammar](https://en.wikipedia.org/wiki/Grammar)ed feed (7) and [parsering](https://en.wikipedia.org/wiki/Comparison_of_parser_generators) (13) across [syntax](https://en.wikipedia.org/wiki/Syntax) (17). 
+
+***Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)***
+
+```scss
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f
+------+------+-----+----------
+      |      |     |  1  | 
+      |      |  1  +-----+          
+      |  1   |     |  2  | (5)
+      |      |-----+-----+
+      |      |     |  3  |
+  1   +------+  2  +-----+----
+      |      |     |  4  |
+      |      +-----+-----+
+      |  2   |     |  5  | (7)
+      |      |  3  +-----+
+      |      |     |  6  |
+------+------+-----+-----+------      } (36)
+      |      |     |  7  |
+      |      |  4  +-----+
+      |  3   |     |  8  | (11)
+      |      +-----+-----+
+      |      |     |  9  |
+  2   +------|  5  +-----+-----
+      |      |     |  10 |
+      |      |-----+-----+
+      |  4   |     |  11 | (13)
+      |      |  6  +-----+
+      |      |     |  12 |
+------+------+-----+-----+------------------
+      |      |     |  13 |
+      |      |  7  +-----+
+      |  5   |     |  14 | (17)
+      |      |-----+-----+
+      |      |     |  15 |
+  3   +------+  8  +-----+-----       } (36)
+      |      |     |  16 |
+      |      |-----+-----+
+      |  6   |     |  17 | (19)
+      |      |  9  +-----+
+      |      |     |  18 |
+------|------|-----+-----+------
+```
+
+The main background is that, as you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
+
+## Multiplication Zones
+
+Instead of a proved formula we came to a unique expression called ***zeta function***. This expression first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. 
+
+```tip
+This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
+```
+
+![zeta function](https://user-images.githubusercontent.com/8466209/219739322-ebdc1916-249a-49da-8ded-ce0fe1205550.png)
+
+This issue is actually come from ***[Riemann hypothesis](https://youtu.be/zlm1aajH6gY)***, a conjecture about the distribution of complex zeros of the Riemann zeta function that is considered to be ***the most important*** of _[unsolved problems](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)_ in pure mathematics.
+
+```note
+In addition to the trivial roots, there also exist ***complex roots*** for real t. We find that the he first ten (10) non-trivial roots of the Riemann zeta function is occured when the values of t below 50. A plot of the values of ζ(1/2 + it) for t ranging from –50 to +50 is shown below. The roots occur each time ***the locus passes through the origin***. _([mathpages](https://www.mathpages.com/home/kmath738/kmath738.htm))_.
+```
+
+[![trivial roots](https://user-images.githubusercontent.com/8466209/219828222-615a2037-dbcd-4412-95bf-740bb32094de.png)](https://www.mathpages.com/home/kmath738/kmath738.htm)
+
+Meanwhile obtaining the non complex numbers it is easier to look at a graph like the one below which shows Li(x) (blue), R(x) (black), π(x) (red) and x/ln x (green); and then proclaim "R(x) is the best estimate of π(x)." Indeed it is for that range, but as we mentioned above, Li(x)-π(x) changes sign infinitely often, and near where it does, Li(x) would be the best value.
+
+[![non complex numbers](https://user-images.githubusercontent.com/8466209/219214486-e6412fb0-d190-45ae-990f-524532661444.png)](https://primes.utm.edu/howmany.html#better)
+
+And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
+
+## Exponentiation Zones
+
+The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
+
+```warning
+A. E. Ingham says it this way: Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, but we now see that its superiority over Li(x) ***is illusory***... and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_.
+```
+
+[![howmany primes](https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png)](https://primes.utm.edu/howmany.html#pnt)
+
+Moreover in it was verified numerically, in a rigorous way using interval arithmetic, that _[The Riemann hypothesis is true up to 3 · 10^12](https://arxiv.org/pdf/2004.09765.pdf)_. That is, all zeroes β+iγ of the Riemann zeta-function with 0<γ≤3⋅1012 have β=1/2.
+
+```danger
+We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
+```
+
+[![functional equation](https://user-images.githubusercontent.com/8466209/219715694-751fe538-378d-4f58-ae82-ac9e6823ad65.png)](https://arxiv.org/pdf/2004.09765.pdf)
+
+This Euler formula represents the distribution of a group of numbers that are positioned at regular intervals on a straight line to each other. Riemann later extended the definition of zeta(s) to all complex numbers (***except the simple pole at s=1 with residue one***). Euler's product still holds if the real part of s is greater than one. Riemann derived the functional equation of zeta function.
+
+```danger
+The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of gamma(s/2)).  Using the Euler product (with the functional equation) it is easy to show that all the other zeros are in the critical strip of non-real complex numbers with 0 < Re(s) < 1, and that they are symmetric about the critical line Re(s)=1/2. The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
+```
+
+[![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
+
+If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
+
+```warning
+The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
+```
+
+[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
+
+On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+
+Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
+
+## Identition Zones
+
+_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
+
+```note
+The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www.eq19.com/multiplication/12.html#entrypoint-of-momentum-spin-3)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
+```
+
+[![The Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
+
+The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+
+```note
+Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+```
+
+[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+
+The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
+
+```tip
+{{ site.github.latest_release.body }}
+```
+
+[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+
+Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
+
+**[eQuantum Project](https://github.com/eq19)**   
+Copyright © 2023-2024
+
+Reference:
+* [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
+* [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
+* [The Prime Hexagon](https://youtu.be/fQL4KRH3wUQ)
+* [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
